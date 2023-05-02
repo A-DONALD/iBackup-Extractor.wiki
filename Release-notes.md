@@ -1,0 +1,1 @@
+Contains release notes for different versions of the project.
